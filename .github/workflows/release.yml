@@ -7,7 +7,7 @@ on:
 
 jobs:
   build:
-    uses: Datadog/action-prebuildify/.github/workflows/build.yml@e7396bc06bb3cf254b52a144d1360f9bb1b6caee # main
+    uses: Datadog/action-prebuildify/.github/workflows/build.yml@b75a11f21f1a36f87fde44af9c700e0adc5f6cb7 # main
     with:
       target-name: 'metrics'
       package-manager: 'yarn'
